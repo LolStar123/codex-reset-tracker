@@ -109151,11 +109151,11 @@
       "screen_name": "jxnlco",
       "url": "https://x.com/jxnlco",
       "id": "17203692",
-      "followers": 145364,
-      "following": 2911,
+      "followers": 145417,
+      "following": 2914,
       "likes": 8086,
-      "media_count": 3823,
-      "statuses": 39811,
+      "media_count": 3824,
+      "statuses": 39814,
       "name": "jason",
       "description": "vibes @openai",
       "raw_description": {
@@ -109191,13 +109191,13 @@
     "replies": 12,
     "reposts": 4,
     "likes": 103,
-    "bookmarks": 29,
+    "bookmarks": 30,
     "quotes": 0,
     "embed_card": "tweet",
     "created_at": "Tue Nov 24 18:52:30 +0000 2026",
     "created_timestamp": 1795546350,
     "possibly_sensitive": false,
-    "views": 131800,
+    "views": 139628,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109211,7 +109211,7 @@
       "image": {
         "width": 800,
         "height": 419,
-        "url": "https://pbs.twimg.com/card_img/2125301553699442688/Ww8YXlr1?format=jpg&name=800x419"
+        "url": "https://pbs.twimg.com/card_img/2127838296130600960/9SGB3t_5?format=jpg&name=800x419"
       }
     },
     "provider": "twitter",
@@ -109244,11 +109244,11 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1039865,
-      "following": 78,
-      "likes": 10892,
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
       "media_count": 166,
-      "statuses": 3637,
+      "statuses": 3652,
       "name": "Tibo",
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
@@ -109280,13 +109280,13 @@
     },
     "replies": 46,
     "reposts": 0,
-    "likes": 176,
-    "bookmarks": 4,
+    "likes": 177,
+    "bookmarks": 5,
     "quotes": 1,
     "embed_card": "tweet",
     "created_at": "Wed Nov 25 07:39:39 +0000 2026",
     "created_timestamp": 1795592379,
-    "views": 82129,
+    "views": 86399,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109329,11 +109329,11 @@
       "screen_name": "charliermarsh",
       "url": "https://x.com/charliermarsh",
       "id": "23191588",
-      "followers": 55998,
-      "following": 1006,
-      "likes": 26990,
-      "media_count": 987,
-      "statuses": 9908,
+      "followers": 56326,
+      "following": 1008,
+      "likes": 27022,
+      "media_count": 998,
+      "statuses": 9933,
       "name": "Charlie Marsh",
       "description": "@OpenAI. Building Ruff, uv, ty, and other high-performance Python tools with the @astral_sh team.",
       "raw_description": {
@@ -109375,16 +109375,16 @@
       },
       "type": "profile"
     },
-    "replies": 202,
+    "replies": 201,
     "reposts": 80,
-    "likes": 2479,
-    "bookmarks": 140,
+    "likes": 2491,
+    "bookmarks": 141,
     "quotes": 34,
     "embed_card": "summary_large_image",
     "created_at": "Wed Nov 25 19:39:30 +0000 2026",
     "created_timestamp": 1795635570,
     "possibly_sensitive": false,
-    "views": 292046,
+    "views": 310645,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109439,11 +109439,11 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1039865,
-      "following": 78,
-      "likes": 10892,
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
       "media_count": 166,
-      "statuses": 3637,
+      "statuses": 3652,
       "name": "Tibo",
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
@@ -109475,13 +109475,13 @@
     },
     "replies": 69,
     "reposts": 2,
-    "likes": 535,
+    "likes": 541,
     "bookmarks": 7,
     "quotes": 2,
     "embed_card": "tweet",
     "created_at": "Wed Nov 25 19:49:58 +0000 2026",
     "created_timestamp": 1795636198,
-    "views": 131940,
+    "views": 144777,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109558,11 +109558,11 @@
       "screen_name": "trq212",
       "url": "https://x.com/trq212",
       "id": "352806502",
-      "followers": 418476,
-      "following": 2054,
-      "likes": 87698,
-      "media_count": 561,
-      "statuses": 6687,
+      "followers": 418703,
+      "following": 2062,
+      "likes": 87952,
+      "media_count": 560,
+      "statuses": 6692,
       "name": "Thariq",
       "description": "at your service @openai, formerly Claude Code @anthropicai",
       "raw_description": {
@@ -109604,15 +109604,15 @@
       },
       "type": "profile"
     },
-    "replies": 2469,
-    "reposts": 1190,
-    "likes": 32082,
-    "bookmarks": 2967,
-    "quotes": 1314,
+    "replies": 2468,
+    "reposts": 1191,
+    "likes": 32098,
+    "bookmarks": 2962,
+    "quotes": 1316,
     "embed_card": "tweet",
     "created_at": "Wed Nov 25 19:38:35 +0000 2026",
     "created_timestamp": 1795635515,
-    "views": 3755713,
+    "views": 3777400,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
@@ -109648,11 +109648,11 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1039865,
-      "following": 78,
-      "likes": 10892,
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
       "media_count": 166,
-      "statuses": 3637,
+      "statuses": 3652,
       "name": "Tibo",
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
@@ -109684,13 +109684,13 @@
     },
     "replies": 74,
     "reposts": 11,
-    "likes": 2977,
+    "likes": 2985,
     "bookmarks": 29,
     "quotes": 5,
     "embed_card": "tweet",
     "created_at": "Wed Nov 25 19:48:28 +0000 2026",
     "created_timestamp": 1795636108,
-    "views": 221152,
+    "views": 228817,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109721,11 +109721,11 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1039865,
-      "following": 78,
-      "likes": 10892,
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
       "media_count": 166,
-      "statuses": 3637,
+      "statuses": 3652,
       "name": "Tibo",
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
@@ -109755,15 +109755,15 @@
       },
       "type": "profile"
     },
-    "replies": 2206,
-    "reposts": 218,
-    "likes": 8958,
-    "bookmarks": 184,
-    "quotes": 244,
+    "replies": 2265,
+    "reposts": 221,
+    "likes": 9116,
+    "bookmarks": 188,
+    "quotes": 250,
     "embed_card": "tweet",
     "created_at": "Thu Nov 26 07:26:16 +0000 2026",
     "created_timestamp": 1795677976,
-    "views": 1318753,
+    "views": 1523574,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -109789,11 +109789,11 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1039865,
-      "following": 78,
-      "likes": 10892,
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
       "media_count": 166,
-      "statuses": 3637,
+      "statuses": 3652,
       "name": "Tibo",
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
@@ -109823,20 +109823,2761 @@
       },
       "type": "profile"
     },
-    "replies": 6562,
-    "reposts": 1005,
-    "likes": 19789,
-    "bookmarks": 2970,
-    "quotes": 3107,
+    "replies": 6561,
+    "reposts": 1008,
+    "likes": 19836,
+    "bookmarks": 2968,
+    "quotes": 3112,
     "embed_card": "tweet",
     "created_at": "Thu Nov 26 02:50:10 +0000 2026",
     "created_timestamp": 1795661410,
-    "views": 7731910,
+    "views": 7922960,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
     "replying_to": null,
     "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/_samirism/status/2128039716595601694",
+    "id": "2128039716595601694",
+    "text": "new destinations loading ...",
+    "raw_text": {
+      "text": "new destinations loading ... https://t.co/T94PgcNBEQ",
+      "display_text_range": [
+        0,
+        28
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            29,
+            52
+          ],
+          "id": "2128038666274770944",
+          "display": "pic.x.com/T94PgcNBEQ",
+          "original": "https://t.co/T94PgcNBEQ",
+          "replacement": "https://x.com/_samirism/status/2128039716595601694/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_samirism",
+      "url": "https://x.com/_samirism",
+      "id": "384098551",
+      "followers": 36480,
+      "following": 1069,
+      "likes": 753,
+      "media_count": 59,
+      "statuses": 534,
+      "name": "samir",
+      "description": "Dots & ChatGPT @OpenAI, previously @Snap",
+      "raw_description": {
+        "text": "Dots & ChatGPT @OpenAI, previously @Snap",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              15,
+              22
+            ],
+            "original": "OpenAI",
+            "id": ""
+          },
+          {
+            "type": "mention",
+            "indices": [
+              35,
+              40
+            ],
+            "original": "Snap",
+            "id": ""
+          }
+        ]
+      },
+      "location": "Venice, Los Angeles",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1971845878060404742/gr6MFBEx_200x200.jpg",
+      "joined": "Mon Oct 03 02:20:57 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 25,
+    "reposts": 8,
+    "likes": 179,
+    "bookmarks": 17,
+    "quotes": 4,
+    "embed_card": "summary_large_image",
+    "created_at": "Wed Dec 02 08:13:00 +0000 2026",
+    "created_timestamp": 1796199180,
+    "possibly_sensitive": false,
+    "views": 16446,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2128038666274770944",
+          "url": "https://pbs.twimg.com/media/HYhP5GOakAA7iRG.jpg?name=orig",
+          "width": 1106,
+          "height": 1422
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2128038666274770944",
+          "url": "https://pbs.twimg.com/media/HYhP5GOakAA7iRG.jpg?name=orig",
+          "width": 1106,
+          "height": 1422
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2128040464645542323",
+    "id": "2128040464645542323",
+    "text": "@_samirism wonder where this one is going",
+    "raw_text": {
+      "text": "@_samirism wonder where this one is going",
+      "display_text_range": [
+        11,
+        41
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "_samirism",
+          "id": "384098551"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 46,
+    "reposts": 0,
+    "likes": 162,
+    "bookmarks": 9,
+    "quotes": 0,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 08:15:58 +0000 2026",
+    "created_timestamp": 1796199358,
+    "views": 13725,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "_samirism",
+      "status": "2128039716595601694",
+      "url": "https://x.com/_samirism/status/2128039716595601694",
+      "profile_url": "https://x.com/_samirism"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127632122823549130",
+    "id": "2127632122823549130",
+    "text": "Should we rebrand Codex to Cursor",
+    "raw_text": {
+      "text": "Should we rebrand Codex to Cursor",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 2595,
+    "reposts": 286,
+    "likes": 16253,
+    "bookmarks": 511,
+    "quotes": 341,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 05:13:22 +0000 2026",
+    "created_timestamp": 1796102002,
+    "views": 2034404,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/OfficialLoganK/status/2127636789481623741",
+    "id": "2127636789481623741",
+    "text": "@thsottiaux yes and GPT to Neon",
+    "raw_text": {
+      "text": "@thsottiaux yes and GPT to Neon",
+      "display_text_range": [
+        12,
+        31
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "thsottiaux",
+          "id": "1953337039510003712"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "OfficialLoganK",
+      "url": "https://x.com/OfficialLoganK",
+      "id": "284333988",
+      "followers": 422579,
+      "following": 3492,
+      "likes": 163313,
+      "media_count": 699,
+      "statuses": 12167,
+      "name": "Logan Kilpatrick",
+      "description": "Member of technical staff, working on Gemini, @GoogleAIStudio, the Gemini API, & Kaggle. My views!",
+      "raw_description": {
+        "text": "Member of technical staff, working on Gemini, @GoogleAIStudio, the Gemini API, & Kaggle. My views!",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              46,
+              61
+            ],
+            "original": "GoogleAIStudio",
+            "id": ""
+          }
+        ]
+      },
+      "location": "Lkilpatrick@google.com",
+      "banner_url": "https://pbs.twimg.com/profile_banners/284333988/1708698598",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+      "joined": "Tue Apr 19 03:00:17 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://logank.ai",
+        "display_url": "logank.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 275,
+    "reposts": 207,
+    "likes": 12954,
+    "bookmarks": 242,
+    "quotes": 124,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 05:31:54 +0000 2026",
+    "created_timestamp": 1796103114,
+    "views": 713418,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "thsottiaux",
+      "status": "2127632122823549130",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "profile_url": "https://x.com/thsottiaux"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127989535388917983",
+    "id": "2127989535388917983",
+    "text": "@OfficialLoganK Would be funny",
+    "raw_text": {
+      "text": "@OfficialLoganK Would be funny",
+      "display_text_range": [
+        16,
+        30
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            15
+          ],
+          "original": "OfficialLoganK",
+          "id": "284333988"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 14,
+    "reposts": 2,
+    "likes": 224,
+    "bookmarks": 3,
+    "quotes": 0,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 04:53:36 +0000 2026",
+    "created_timestamp": 1796187216,
+    "views": 28857,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "OfficialLoganK",
+      "status": "2127636789481623741",
+      "url": "https://x.com/OfficialLoganK/status/2127636789481623741",
+      "profile_url": "https://x.com/OfficialLoganK"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "id": "2127987172976529572",
+    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+    "raw_text": {
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "display_text_range": [
+        0,
+        169
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 1304,
+    "reposts": 319,
+    "likes": 5594,
+    "bookmarks": 375,
+    "quotes": 682,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 04:44:12 +0000 2026",
+    "created_timestamp": 1796186652,
+    "views": 714446,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "raw_text": {
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "thsottiaux",
+        "url": "https://x.com/thsottiaux",
+        "id": "1953337039510003712",
+        "followers": 1051151,
+        "following": 79,
+        "likes": 10906,
+        "media_count": 166,
+        "statuses": 3652,
+        "name": "Tibo",
+        "description": "Codex & ChatGPT @OpenAI",
+        "raw_description": {
+          "text": "Codex & ChatGPT @OpenAI",
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                16,
+                23
+              ],
+              "original": "OpenAI",
+              "id": ""
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+        "joined": "Thu Aug 07 06:07:07 +0000 2025",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 5415,
+      "reposts": 858,
+      "likes": 18527,
+      "bookmarks": 1192,
+      "quotes": 1350,
+      "embed_card": "tweet",
+      "created_at": "Tue Dec 01 06:13:50 +0000 2026",
+      "created_timestamp": 1796105630,
+      "views": 3616194,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/CtrlAltDwayne/status/2127924293548064817",
+    "id": "2127924293548064817",
+    "text": "Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.",
+    "raw_text": {
+      "text": "Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.",
+      "display_text_range": [
+        0,
+        136
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "CtrlAltDwayne",
+      "url": "https://x.com/CtrlAltDwayne",
+      "id": "1656279377213263873",
+      "followers": 7820,
+      "following": 3442,
+      "likes": 56203,
+      "media_count": 3767,
+      "statuses": 38922,
+      "name": "Dwayne",
+      "description": "dev // math // bugs // shitpoasts http://makeshortlist.com | http://koalarecord.com | http://postshelf.app | https://queryanvil.com | https://betterrichtext.com",
+      "raw_description": {
+        "text": "dev // math // bugs // shitpoasts https://t.co/I3tEOZxaZY | https://t.co/57X5RjJn9u | https://t.co/D7KBOoXvd0 | https://t.co/XGJRJxO2fd | https://t.co/Ajwl1TK1PW",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              34,
+              57
+            ],
+            "original": "https://t.co/I3tEOZxaZY",
+            "replacement": "http://makeshortlist.com",
+            "display": "makeshortlist.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              60,
+              83
+            ],
+            "original": "https://t.co/57X5RjJn9u",
+            "replacement": "http://koalarecord.com",
+            "display": "koalarecord.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              86,
+              109
+            ],
+            "original": "https://t.co/D7KBOoXvd0",
+            "replacement": "http://postshelf.app",
+            "display": "postshelf.app"
+          },
+          {
+            "type": "url",
+            "indices": [
+              112,
+              135
+            ],
+            "original": "https://t.co/XGJRJxO2fd",
+            "replacement": "https://queryanvil.com",
+            "display": "queryanvil.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              138,
+              161
+            ],
+            "original": "https://t.co/Ajwl1TK1PW",
+            "replacement": "https://betterrichtext.com",
+            "display": "betterrichtext.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1656279377213263873/1731995323",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1997973379287298050/nk0mLS46_200x200.jpg",
+      "joined": "Wed May 10 12:46:08 +0000 2023",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 27,
+    "reposts": 10,
+    "likes": 1570,
+    "bookmarks": 79,
+    "quotes": 2,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 00:34:21 +0000 2026",
+    "created_timestamp": 1796171661,
+    "views": 223306,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/thsottiaux/status/2127649979397525698",
+      "id": "2127649979397525698",
+      "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+      "raw_text": {
+        "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+        "display_text_range": [
+          15,
+          85
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              14
+            ],
+            "original": "local0ptimist",
+            "id": "1282367965934104577"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "thsottiaux",
+        "url": "https://x.com/thsottiaux",
+        "id": "1953337039510003712",
+        "followers": 1051151,
+        "following": 79,
+        "likes": 10906,
+        "media_count": 166,
+        "statuses": 3652,
+        "name": "Tibo",
+        "description": "Codex & ChatGPT @OpenAI",
+        "raw_description": {
+          "text": "Codex & ChatGPT @OpenAI",
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                16,
+                23
+              ],
+              "original": "OpenAI",
+              "id": ""
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+        "joined": "Thu Aug 07 06:07:07 +0000 2025",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 100,
+      "reposts": 10,
+      "likes": 705,
+      "bookmarks": 35,
+      "quotes": 12,
+      "embed_card": "tweet",
+      "created_at": "Tue Dec 01 06:24:19 +0000 2026",
+      "created_timestamp": 1796106259,
+      "views": 379961,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127981425240797284",
+    "id": "2127981425240797284",
+    "text": "@CtrlAltDwayne I did try Neon",
+    "raw_text": {
+      "text": "@CtrlAltDwayne I did try Neon",
+      "display_text_range": [
+        15,
+        29
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            14
+          ],
+          "original": "CtrlAltDwayne",
+          "id": "1656279377213263873"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 302,
+    "reposts": 21,
+    "likes": 1456,
+    "bookmarks": 40,
+    "quotes": 33,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 04:21:22 +0000 2026",
+    "created_timestamp": 1796185282,
+    "views": 157995,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "CtrlAltDwayne",
+      "status": "2127924293548064817",
+      "url": "https://x.com/CtrlAltDwayne/status/2127924293548064817",
+      "profile_url": "https://x.com/CtrlAltDwayne"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/LinusMixson/status/2127691071417471228",
+    "id": "2127691071417471228",
+    "text": "This was about Dots lol",
+    "raw_text": {
+      "text": "This was about Dots lol",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "LinusMixson",
+      "url": "https://x.com/LinusMixson",
+      "id": "2050020036254011392",
+      "followers": 3149,
+      "following": 530,
+      "likes": 27552,
+      "media_count": 702,
+      "statuses": 11736,
+      "name": "Linus Mixson",
+      "description": "Former gifted kid with ADHD, autism, low IQ, diminished penile volume, erectile dysfunction, body odor.",
+      "raw_description": {
+        "text": "Former gifted kid with ADHD, autism, low IQ, diminished penile volume, erectile dysfunction, body odor.",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2050020506901131264/j6uwQ_qt_200x200.jpg",
+      "joined": "Fri May 01 01:10:39 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "http://linusmixson.net",
+        "display_url": "linusmixson.net"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 27,
+    "reposts": 12,
+    "likes": 1329,
+    "bookmarks": 69,
+    "quotes": 2,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 09:07:36 +0000 2026",
+    "created_timestamp": 1796116056,
+    "views": 172406,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/thsottiaux/status/2084483765158719542",
+      "id": "2084483765158719542",
+      "text": "Given some of the results I'm seeing recently, it's pretty clear Codex is a good harness.\n\nBut it will seem primitive in 2-3 months and we're about to go through another major evolution in how we use AI at the frontier. The next generation of models need more than your laptop.",
+      "raw_text": {
+        "text": "Given some of the results I'm seeing recently, it's pretty clear Codex is a good harness.\n\nBut it will seem primitive in 2-3 months and we're about to go through another major evolution in how we use AI at the frontier. The next generation of models need more than your laptop.",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "thsottiaux",
+        "url": "https://x.com/thsottiaux",
+        "id": "1953337039510003712",
+        "followers": 1051151,
+        "following": 79,
+        "likes": 10906,
+        "media_count": 166,
+        "statuses": 3652,
+        "name": "Tibo",
+        "description": "Codex & ChatGPT @OpenAI",
+        "raw_description": {
+          "text": "Codex & ChatGPT @OpenAI",
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                16,
+                23
+              ],
+              "original": "OpenAI",
+              "id": ""
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+        "joined": "Thu Aug 07 06:07:07 +0000 2025",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 1736,
+      "reposts": 614,
+      "likes": 15480,
+      "bookmarks": 1817,
+      "quotes": 569,
+      "embed_card": "tweet",
+      "created_at": "Tue Aug 04 03:37:12 +0000 2026",
+      "created_timestamp": 1785814632,
+      "views": 3193377,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127979299307430090",
+    "id": "2127979299307430090",
+    "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+    "raw_text": {
+      "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+      "display_text_range": [
+        13,
+        71
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "LinusMixson",
+          "id": "2050020036254011392"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 149,
+    "reposts": 16,
+    "likes": 600,
+    "bookmarks": 34,
+    "quotes": 12,
+    "embed_card": "tweet",
+    "created_at": "Wed Dec 02 04:12:55 +0000 2026",
+    "created_timestamp": 1796184775,
+    "views": 85278,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "LinusMixson",
+      "status": "2127691071417471228",
+      "url": "https://x.com/LinusMixson/status/2127691071417471228",
+      "profile_url": "https://x.com/LinusMixson"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/charliermarsh/status/2127815087645671513",
+    "id": "2127815087645671513",
+    "text": "Announcing ty 1.0: an extremely fast type checker and language server for Python.\n\nIn deploying ty internally across many, many millions of LOC, we've seen a 24x speedup and a 73% reduction in memory use.\n\nWe're now ready to recommend it for production use, for all users.",
+    "raw_text": {
+      "text": "Announcing ty 1.0: an extremely fast type checker and language server for Python.\n\nIn deploying ty internally across many, many millions of LOC, we've seen a 24x speedup and a 73% reduction in memory use.\n\nWe're now ready to recommend it for production use, for all users. https://t.co/VBbEOIWcCk",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            273,
+            296
+          ],
+          "id": "2127812078752645120",
+          "display": "pic.x.com/VBbEOIWcCk",
+          "original": "https://t.co/VBbEOIWcCk",
+          "replacement": "https://x.com/charliermarsh/status/2127815087645671513/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "charliermarsh",
+      "url": "https://x.com/charliermarsh",
+      "id": "23191588",
+      "followers": 56326,
+      "following": 1008,
+      "likes": 27022,
+      "media_count": 998,
+      "statuses": 9933,
+      "name": "Charlie Marsh",
+      "description": "@OpenAI. Building Ruff, uv, ty, and other high-performance Python tools with the @astral_sh team.",
+      "raw_description": {
+        "text": "@OpenAI. Building Ruff, uv, ty, and other high-performance Python tools with the @astral_sh team.",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              7
+            ],
+            "original": "OpenAI",
+            "id": ""
+          },
+          {
+            "type": "mention",
+            "indices": [
+              81,
+              91
+            ],
+            "original": "astral_sh",
+            "id": ""
+          }
+        ]
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/23191588/1669747237",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1490182599981125634/ex0Jezvf_200x200.jpg",
+      "joined": "Sat Mar 07 13:25:03 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://github.com/charliermarsh",
+        "display_url": "github.com/charliermarsh"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 121,
+    "reposts": 404,
+    "likes": 4458,
+    "bookmarks": 1374,
+    "quotes": 69,
+    "embed_card": "summary_large_image",
+    "created_at": "Tue Dec 01 17:20:24 +0000 2026",
+    "created_timestamp": 1796145624,
+    "possibly_sensitive": false,
+    "views": 203705,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2127812078752645120",
+          "url": "https://pbs.twimg.com/media/HYeBz97WQAAkSJS.jpg?name=orig",
+          "width": 1774,
+          "height": 887
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2127812078752645120",
+          "url": "https://pbs.twimg.com/media/HYeBz97WQAAkSJS.jpg?name=orig",
+          "width": 1774,
+          "height": 887
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1953337039510003712",
+      "name": "Tibo",
+      "screen_name": "thsottiaux",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "url": "https://x.com/thsottiaux"
+    }
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/local0ptimist/status/2127428739588108438",
+    "id": "2127428739588108438",
+    "text": "sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis",
+    "raw_text": {
+      "text": "sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis",
+      "display_text_range": [
+        0,
+        103
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "local0ptimist",
+      "url": "https://x.com/local0ptimist",
+      "id": "1282367965934104577",
+      "followers": 5143,
+      "following": 1171,
+      "likes": 40433,
+      "media_count": 489,
+      "statuses": 11388,
+      "name": "kenneth",
+      "description": "forward deployed @googledeepmind | benchmarks @kaggle | prev. @spacex @glean",
+      "raw_description": {
+        "text": "forward deployed @googledeepmind | benchmarks @kaggle | prev. @spacex @glean",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              17,
+              32
+            ],
+            "original": "googledeepmind",
+            "id": ""
+          },
+          {
+            "type": "mention",
+            "indices": [
+              46,
+              53
+            ],
+            "original": "kaggle",
+            "id": ""
+          },
+          {
+            "type": "mention",
+            "indices": [
+              62,
+              69
+            ],
+            "original": "spacex",
+            "id": ""
+          },
+          {
+            "type": "mention",
+            "indices": [
+              70,
+              76
+            ],
+            "original": "glean",
+            "id": ""
+          }
+        ]
+      },
+      "location": "noosphere, earth",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1282367965934104577/1764452703",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2079633290487873536/DPENlf2j_200x200.jpg",
+      "joined": "Sun Jul 12 17:35:38 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://kenneth.computer",
+        "display_url": "kenneth.computer"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 261,
+    "reposts": 206,
+    "likes": 14247,
+    "bookmarks": 1030,
+    "quotes": 55,
+    "embed_card": "tweet",
+    "created_at": "Mon Nov 30 15:45:11 +0000 2026",
+    "created_timestamp": 1796053511,
+    "views": 855605,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/TheAhmadOsman/status/2127422180921069799",
+      "id": "2127422180921069799",
+      "text": "Gemini Neon is now nerfed, it was good while it lasted I guess",
+      "raw_text": {
+        "text": "Gemini Neon is now nerfed, it was good while it lasted I guess",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "TheAhmadOsman",
+        "url": "https://x.com/TheAhmadOsman",
+        "id": "248951926",
+        "followers": 82642,
+        "following": 533,
+        "likes": 71900,
+        "media_count": 4387,
+        "statuses": 28122,
+        "name": "Ahmad",
+        "description": "Founder and CEO, @OsmanticAI — Accelerating Local AI Adoption • I moderate GPUs on r/LocalLLaMA",
+        "raw_description": {
+          "text": "Founder and CEO, @OsmanticAI — Accelerating Local AI Adoption • I moderate GPUs on r/LocalLLaMA",
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                17,
+                28
+              ],
+              "original": "OsmanticAI",
+              "id": ""
+            }
+          ]
+        },
+        "location": "San Francisco, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/248951926/1751118507",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1831406651829559296/iMbSOxdP_200x200.jpg",
+        "joined": "Tue Feb 08 01:53:15 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "https://www.osmantic.com",
+          "display_url": "osmantic.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 238,
+      "reposts": 30,
+      "likes": 1660,
+      "bookmarks": 173,
+      "quotes": 48,
+      "embed_card": "tweet",
+      "created_at": "Mon Nov 30 15:19:08 +0000 2026",
+      "created_timestamp": 1796051948,
+      "views": 1045473,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "raw_text": {
+      "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+      "display_text_range": [
+        15,
+        85
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            14
+          ],
+          "original": "local0ptimist",
+          "id": "1282367965934104577"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 100,
+    "reposts": 10,
+    "likes": 705,
+    "bookmarks": 35,
+    "quotes": 12,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 06:24:19 +0000 2026",
+    "created_timestamp": 1796106259,
+    "views": 379961,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "local0ptimist",
+      "status": "2127428739588108438",
+      "url": "https://x.com/local0ptimist/status/2127428739588108438",
+      "profile_url": "https://x.com/local0ptimist"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "id": "2127647342405054646",
+    "text": "Global reset tomorrow around 4pm PST. We're so back",
+    "raw_text": {
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "display_text_range": [
+        0,
+        51
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 5415,
+    "reposts": 858,
+    "likes": 18527,
+    "bookmarks": 1192,
+    "quotes": 1350,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 06:13:50 +0000 2026",
+    "created_timestamp": 1796105630,
+    "views": 3616194,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/Voelori/status/2127648459318788401",
+    "id": "2127648459318788401",
+    "text": "@thsottiaux Tibo what the fuck",
+    "raw_text": {
+      "text": "@thsottiaux Tibo what the fuck https://t.co/xRV3DOlbo5",
+      "display_text_range": [
+        12,
+        30
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "thsottiaux",
+          "id": "1953337039510003712"
+        },
+        {
+          "type": "media",
+          "indices": [
+            31,
+            54
+          ],
+          "id": "2127648413218942977",
+          "display": "pic.x.com/xRV3DOlbo5",
+          "original": "https://t.co/xRV3DOlbo5",
+          "replacement": "https://x.com/Voelori/status/2127648459318788401/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Voelori",
+      "url": "https://x.com/Voelori",
+      "id": "2046225196881743872",
+      "followers": 12,
+      "following": 73,
+      "likes": 196,
+      "media_count": 11,
+      "statuses": 61,
+      "name": "Voelori",
+      "description": "Voelori - privacy-first software, local AI tools, and Voepus, a persistent 3D workspace. Runs on your machine. Your files, your memory, your control.",
+      "raw_description": {
+        "text": "Voelori - privacy-first software, local AI tools, and Voepus, a persistent 3D workspace. Runs on your machine. Your files, your memory, your control.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2046225196881743872/1794209972",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2119696369300520960/4QyZvRey_200x200.jpg",
+      "joined": "Mon Apr 20 13:51:41 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://voelori.online/",
+        "display_url": "voelori.online"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 15,
+    "reposts": 1,
+    "likes": 421,
+    "bookmarks": 6,
+    "quotes": 0,
+    "embed_card": "summary_large_image",
+    "created_at": "Tue Dec 01 06:18:17 +0000 2026",
+    "created_timestamp": 1796105897,
+    "possibly_sensitive": false,
+    "views": 370142,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "thsottiaux",
+      "status": "2127647342405054646",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "profile_url": "https://x.com/thsottiaux"
+    },
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2127648413218942977",
+          "url": "https://pbs.twimg.com/media/HYbs9YTWsAEjg8u.png?name=orig",
+          "width": 518,
+          "height": 80
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2127648413218942977",
+          "url": "https://pbs.twimg.com/media/HYbs9YTWsAEjg8u.png?name=orig",
+          "width": 518,
+          "height": 80
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127649353124954552",
+    "id": "2127649353124954552",
+    "text": "@Voelori Plenty of time",
+    "raw_text": {
+      "text": "@Voelori Plenty of time",
+      "display_text_range": [
+        9,
+        23
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            8
+          ],
+          "original": "Voelori",
+          "id": "2046225196881743872"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 48,
+    "reposts": 1,
+    "likes": 628,
+    "bookmarks": 5,
+    "quotes": 0,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 06:21:50 +0000 2026",
+    "created_timestamp": 1796106110,
+    "views": 327286,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "Voelori",
+      "status": "2127648459318788401",
+      "url": "https://x.com/Voelori/status/2127648459318788401",
+      "profile_url": "https://x.com/Voelori"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/MrTacticalX/status/2127647441658990696",
+    "id": "2127647441658990696",
+    "text": "@thsottiaux",
+    "raw_text": {
+      "text": "@thsottiaux https://t.co/UTkmXE3nkm",
+      "display_text_range": [
+        11,
+        11
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "thsottiaux",
+          "id": "1953337039510003712"
+        },
+        {
+          "type": "media",
+          "indices": [
+            12,
+            35
+          ],
+          "id": "2127647431701540864",
+          "display": "pic.x.com/UTkmXE3nkm",
+          "original": "https://t.co/UTkmXE3nkm",
+          "replacement": "https://x.com/MrTacticalX/status/2127647441658990696/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MrTacticalX",
+      "url": "https://x.com/MrTacticalX",
+      "id": "2055282666442805248",
+      "followers": 3880,
+      "following": 963,
+      "likes": 7303,
+      "media_count": 728,
+      "statuses": 4624,
+      "name": "Mr Tactical",
+      "description": " Apple Developer",
+      "raw_description": {
+        "text": " Apple Developer",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2055282666442805248/1791852735",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2109983814856396800/te17eghr_200x200.jpg",
+      "joined": "Fri May 15 13:59:36 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 41,
+    "reposts": 32,
+    "likes": 2938,
+    "bookmarks": 50,
+    "quotes": 6,
+    "embed_card": "summary_large_image",
+    "created_at": "Tue Dec 01 06:14:14 +0000 2026",
+    "created_timestamp": 1796105654,
+    "possibly_sensitive": false,
+    "views": 445856,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": {
+      "screen_name": "thsottiaux",
+      "status": "2127647342405054646",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "profile_url": "https://x.com/thsottiaux"
+    },
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2127647431701540864",
+          "url": "https://pbs.twimg.com/media/HYbsEP3XsAAcLNA.jpg?name=orig",
+          "width": 1206,
+          "height": 1484
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2127647431701540864",
+          "url": "https://pbs.twimg.com/media/HYbsEP3XsAAcLNA.jpg?name=orig",
+          "width": 1206,
+          "height": 1484
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127649228642279840",
+    "id": "2127649228642279840",
+    "text": "@MrTacticalX Nice thumb you've got there",
+    "raw_text": {
+      "text": "@MrTacticalX Nice thumb you've got there",
+      "display_text_range": [
+        13,
+        40
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "MrTacticalX",
+          "id": "2055282666442805248"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 89,
+    "reposts": 13,
+    "likes": 2062,
+    "bookmarks": 18,
+    "quotes": 8,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 06:21:20 +0000 2026",
+    "created_timestamp": 1796106080,
+    "views": 369038,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "MrTacticalX",
+      "status": "2127647441658990696",
+      "url": "https://x.com/MrTacticalX/status/2127647441658990696",
+      "profile_url": "https://x.com/MrTacticalX"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/rickyfm/status/2127454125680103476",
+    "id": "2127454125680103476",
+    "text": "Today is my first day at OpenAI ✨",
+    "raw_text": {
+      "text": "Today is my first day at OpenAI ✨ https://t.co/YUAJ99AqgF",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            34,
+            57
+          ],
+          "id": "2127449236363153409",
+          "display": "pic.x.com/YUAJ99AqgF",
+          "original": "https://t.co/YUAJ99AqgF",
+          "replacement": "https://x.com/rickyfm/status/2127454125680103476/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rickyfm",
+      "url": "https://x.com/rickyfm",
+      "id": "244965762",
+      "followers": 41062,
+      "following": 914,
+      "likes": 91547,
+      "media_count": 2259,
+      "statuses": 25650,
+      "name": "Ricky",
+      "description": "ChatGPT and Codex @openai • React Core Team • Forbes 30 worst over 30",
+      "raw_description": {
+        "text": "ChatGPT and Codex @openai • React Core Team • Forbes 30 worst over 30",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              18,
+              25
+            ],
+            "original": "openai",
+            "id": ""
+          }
+        ]
+      },
+      "location": "Ohio",
+      "banner_url": "https://pbs.twimg.com/profile_banners/244965762/1556380520",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1966922593916612608/BtIO0LK-_200x200.jpg",
+      "joined": "Sun Jan 30 15:13:00 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/ricky.fm",
+        "display_url": "bsky.app/profile/ricky.…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 270,
+    "reposts": 45,
+    "likes": 3495,
+    "bookmarks": 106,
+    "quotes": 16,
+    "embed_card": "summary_large_image",
+    "created_at": "Mon Nov 30 17:26:04 +0000 2026",
+    "created_timestamp": 1796059564,
+    "possibly_sensitive": false,
+    "views": 225029,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2127449236363153409",
+          "url": "https://pbs.twimg.com/media/HYY3zwsaEAE9Vrn.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2127449236363153409",
+          "url": "https://pbs.twimg.com/media/HYY3zwsaEAE9Vrn.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127631648766488900",
+    "id": "2127631648766488900",
+    "text": "@rickyfm Let's go. Welcome!!",
+    "raw_text": {
+      "text": "@rickyfm Let's go. Welcome!!",
+      "display_text_range": [
+        9,
+        28
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            8
+          ],
+          "original": "rickyfm",
+          "id": "244965762"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 22,
+    "reposts": 1,
+    "likes": 268,
+    "bookmarks": 0,
+    "quotes": 2,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 05:11:29 +0000 2026",
+    "created_timestamp": 1796101889,
+    "views": 50278,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "rickyfm",
+      "status": "2127454125680103476",
+      "url": "https://x.com/rickyfm/status/2127454125680103476",
+      "profile_url": "https://x.com/rickyfm"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/willdepue/status/2127325998077321344",
+    "id": "2127325998077321344",
+    "text": "guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever",
+    "raw_text": {
+      "text": "guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever",
+      "display_text_range": [
+        0,
+        260
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "willdepue",
+      "url": "https://x.com/willdepue",
+      "id": "998575387067142144",
+      "followers": 108130,
+      "following": 2808,
+      "likes": 47656,
+      "media_count": 913,
+      "statuses": 10953,
+      "name": "will depue",
+      "description": "dei ex machina. fire in the madhouse at the end of time.\nprev @ openai (sora 1 & 2, posttraining o3/4o, pretraining moonshots)",
+      "raw_description": {
+        "text": "dei ex machina. fire in the madhouse at the end of time.\nprev @ openai (sora 1 & 2, posttraining o3/4o, pretraining moonshots)",
+        "facets": []
+      },
+      "location": "the bunker",
+      "banner_url": "https://pbs.twimg.com/profile_banners/998575387067142144/1795279499",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1933036715343839232/NtsZBjee_200x200.jpg",
+      "joined": "Mon May 21 14:44:59 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://willdepue.net",
+        "display_url": "willdepue.net"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 93,
+    "reposts": 29,
+    "likes": 2219,
+    "bookmarks": 421,
+    "quotes": 26,
+    "embed_card": "tweet",
+    "created_at": "Mon Nov 30 08:56:56 +0000 2026",
+    "created_timestamp": 1796029016,
+    "views": 377709,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127631427714113678",
+    "id": "2127631427714113678",
+    "text": "@willdepue Strawberry?",
+    "raw_text": {
+      "text": "@willdepue Strawberry?",
+      "display_text_range": [
+        11,
+        22
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "willdepue",
+          "id": "998575387067142144"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 39,
+    "reposts": 5,
+    "likes": 441,
+    "bookmarks": 13,
+    "quotes": 3,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 05:10:36 +0000 2026",
+    "created_timestamp": 1796101836,
+    "views": 121418,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "willdepue",
+      "status": "2127325998077321344",
+      "url": "https://x.com/willdepue/status/2127325998077321344",
+      "profile_url": "https://x.com/willdepue"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/laurensdp/status/2127403163921899857",
+    "id": "2127403163921899857",
+    "text": "Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM.\n\nYour prompt and the answer stay encrypted the entire time, even while the model works on them. \n\nNobody but you can read them. Not us, not the cloud.\n\nTry it in your browser: http://bel.belfortlabs.com",
+    "raw_text": {
+      "text": "Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM.\n\nYour prompt and the answer stay encrypted the entire time, even while the model works on them. \n\nNobody but you can read them. Not us, not the cloud.\n\nTry it in your browser: https://t.co/TovMEpWBZl",
+      "display_text_range": [
+        0,
+        370
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2127401391463579648",
+          "display": "pic.x.com/ORwafIVIKM",
+          "original": "https://t.co/ORwafIVIKM",
+          "replacement": "https://x.com/laurensdp/status/2127403163921899857/video/1"
+        },
+        {
+          "type": "url",
+          "indices": [
+            347,
+            370
+          ],
+          "original": "https://t.co/TovMEpWBZl",
+          "replacement": "http://bel.belfortlabs.com",
+          "display": "bel.belfortlabs.com"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "laurensdp",
+      "url": "https://x.com/laurensdp",
+      "id": "77468384",
+      "followers": 4871,
+      "following": 1169,
+      "likes": 3452,
+      "media_count": 86,
+      "statuses": 1006,
+      "name": "Laurens De Poorter",
+      "description": "end-to-end encrypted intelligence @belfortlabs 🤖",
+      "raw_description": {
+        "text": "end-to-end encrypted intelligence @belfortlabs 🤖",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              34,
+              46
+            ],
+            "original": "belfortlabs",
+            "id": ""
+          }
+        ]
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/77468384/1796048587",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2047207716536614912/TwKIF5CK_200x200.jpg",
+      "joined": "Sat Sep 26 12:56:19 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 521,
+    "reposts": 550,
+    "likes": 6608,
+    "bookmarks": 5101,
+    "quotes": 428,
+    "embed_card": "player",
+    "created_at": "Mon Nov 30 14:03:34 +0000 2026",
+    "created_timestamp": 1796047414,
+    "possibly_sensitive": false,
+    "views": 2397218,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "id": "2127401391463579648",
+          "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/3840x2160/TLfIclQhsIXeXnNs.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127401391463579648/img/a4Ivs2MKyv37Rclw.jpg",
+          "duration": 70.058,
+          "width": 3840,
+          "height": 2160,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/pl/Q3daGMINWLcIyroJ.m3u8?tag=29&v=fe5",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/480x270/1t9yvVVJUogTPCph.mp4?tag=29",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/640x360/HaPkR4Lw4VY2F1C4.mp4?tag=29",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/1280x720/DEcG8x_y5gQMAULh.mp4?tag=29",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/1920x1080/V8hJj7pVSeC9HOPr.mp4?tag=29",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/3840x2160/TLfIclQhsIXeXnNs.mp4?tag=29",
+              "bitrate": 25128000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null
+        }
+      ],
+      "videos": [
+        {
+          "id": "2127401391463579648",
+          "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/3840x2160/TLfIclQhsIXeXnNs.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127401391463579648/img/a4Ivs2MKyv37Rclw.jpg",
+          "duration": 70.058,
+          "width": 3840,
+          "height": 2160,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/pl/Q3daGMINWLcIyroJ.m3u8?tag=29&v=fe5",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/480x270/1t9yvVVJUogTPCph.mp4?tag=29",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/640x360/HaPkR4Lw4VY2F1C4.mp4?tag=29",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/1280x720/DEcG8x_y5gQMAULh.mp4?tag=29",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/1920x1080/V8hJj7pVSeC9HOPr.mp4?tag=29",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2127401391463579648/vid/avc1/3840x2160/TLfIclQhsIXeXnNs.mp4?tag=29",
+              "bitrate": 25128000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null
+        }
+      ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127631076126507144",
+    "id": "2127631076126507144",
+    "text": "@laurensdp @mvanbeirendonck @belfortlabs Congrats!",
+    "raw_text": {
+      "text": "@laurensdp @mvanbeirendonck @belfortlabs Congrats!",
+      "display_text_range": [
+        41,
+        50
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "laurensdp",
+          "id": "77468384"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            11,
+            27
+          ],
+          "original": "mvanbeirendonck",
+          "id": "1182293248779460608"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            28,
+            40
+          ],
+          "original": "belfortlabs",
+          "id": "1736846242766852096"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 16,
+    "reposts": 5,
+    "likes": 190,
+    "bookmarks": 5,
+    "quotes": 1,
+    "embed_card": "tweet",
+    "created_at": "Tue Dec 01 05:09:12 +0000 2026",
+    "created_timestamp": 1796101752,
+    "views": 40423,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": {
+      "screen_name": "laurensdp",
+      "status": "2127403163921899857",
+      "url": "https://x.com/laurensdp/status/2127403163921899857",
+      "profile_url": "https://x.com/laurensdp"
+    },
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  {
+    "type": "status",
+    "url": "https://x.com/thsottiaux/status/2127630384460668973",
+    "id": "2127630384460668973",
+    "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+    "raw_text": {
+      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "display_text_range": [
+        0,
+        147
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thsottiaux",
+      "url": "https://x.com/thsottiaux",
+      "id": "1953337039510003712",
+      "followers": 1051151,
+      "following": 79,
+      "likes": 10906,
+      "media_count": 166,
+      "statuses": 3652,
+      "name": "Tibo",
+      "description": "Codex & ChatGPT @OpenAI",
+      "raw_description": {
+        "text": "Codex & ChatGPT @OpenAI",
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              23
+            ],
+            "original": "OpenAI",
+            "id": ""
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+      "joined": "Thu Aug 07 06:07:07 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 782,
+    "reposts": 194,
+    "likes": 4402,
+    "bookmarks": 1265,
+    "quotes": 115,
+    "embed_card": "player",
+    "created_at": "Tue Dec 01 05:06:27 +0000 2026",
+    "created_timestamp": 1796101587,
+    "views": 970523,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "id": "2127535412822659537",
+      "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo.",
+      "raw_text": {
+        "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo. https://t.co/0UTO4aPMIe",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              252,
+              259
+            ],
+            "original": "github",
+            "id": "13334762"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              263,
+              270
+            ],
+            "original": "gitlab",
+            "id": "390167291"
+          },
+          {
+            "type": "media",
+            "indices": [
+              277,
+              300
+            ],
+            "id": "2127535343629107200",
+            "display": "pic.x.com/0UTO4aPMIe",
+            "original": "https://t.co/0UTO4aPMIe",
+            "replacement": "https://x.com/OpenAIDevs/status/2127535412822659537/video/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "OpenAIDevs",
+        "url": "https://x.com/OpenAIDevs",
+        "id": "1633874951508721686",
+        "followers": 488012,
+        "following": 2,
+        "likes": 5507,
+        "media_count": 681,
+        "statuses": 3417,
+        "name": "OpenAI Developers",
+        "description": "Official updates for developers building with Codex & the OpenAI Platform • Service status: https://status.openai.com",
+        "raw_description": {
+          "text": "Official updates for developers building with Codex & the OpenAI Platform • Service status: https://t.co/kZwnwdYYEq",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                92,
+                115
+              ],
+              "original": "https://t.co/kZwnwdYYEq",
+              "replacement": "https://status.openai.com",
+              "display": "status.openai.com"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1633874951508721686/1769809873",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_200x200.jpg",
+        "joined": "Thu Mar 09 16:58:51 +0000 2023",
+        "protected": false,
+        "website": {
+          "url": "https://developers.openai.com",
+          "display_url": "developers.openai.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "type": "profile"
+      },
+      "replies": 307,
+      "reposts": 268,
+      "likes": 3545,
+      "bookmarks": 1659,
+      "quotes": 254,
+      "embed_card": "player",
+      "created_at": "Mon Nov 30 22:49:04 +0000 2026",
+      "created_timestamp": 1796078944,
+      "possibly_sensitive": false,
+      "views": 1232262,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {
+        "all": [
+          {
+            "id": "2127535343629107200",
+            "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1920x1080/EyMHdPHWfS_HaFBM.mp4?tag=16",
+            "thumbnail_url": "https://pbs.twimg.com/media/HYaGjHGakAAiYER.jpg",
+            "duration": 94.928,
+            "width": 3840,
+            "height": 2160,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/pl/o1LrRZIT2-xwtNb2.m3u8?tag=16&v=2a1",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/480x270/9Td-7eRw85hHnDH4.mp4?tag=16",
+                "bitrate": 288000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/640x360/Nq3PLlMCz2Ym3Cvd.mp4?tag=16",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1280x720/zqf4mvVesaraK-4R.mp4?tag=16",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1920x1080/EyMHdPHWfS_HaFBM.mp4?tag=16",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null
+          }
+        ],
+        "videos": [
+          {
+            "id": "2127535343629107200",
+            "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1920x1080/EyMHdPHWfS_HaFBM.mp4?tag=16",
+            "thumbnail_url": "https://pbs.twimg.com/media/HYaGjHGakAAiYER.jpg",
+            "duration": 94.928,
+            "width": 3840,
+            "height": 2160,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/pl/o1LrRZIT2-xwtNb2.m3u8?tag=16&v=2a1",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/480x270/9Td-7eRw85hHnDH4.mp4?tag=16",
+                "bitrate": 288000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/640x360/Nq3PLlMCz2Ym3Cvd.mp4?tag=16",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1280x720/zqf4mvVesaraK-4R.mp4?tag=16",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2127535343629107200/vid/avc1/1920x1080/EyMHdPHWfS_HaFBM.mp4?tag=16",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null
+          }
+        ]
+      },
+      "provider": "twitter",
+      "reposted_by": null
+    },
     "provider": "twitter",
     "reposted_by": null
   }
