@@ -1,6 +1,55 @@
 {
   "posts": [
     {
+      "id": "2128395632465576043",
+      "author": "thsottiaux",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "at": "2026-12-03T07:47:17.000Z",
+      "parentMissing": false,
+      "category": "confirmed",
+      "summary": "My dot just confirmed that the reset is done",
+      "resetType": "regular",
+      "provenance": "direct",
+      "eventBasis": "confirmation"
+    },
+    {
+      "id": "2128238343527989714",
+      "author": "thsottiaux",
+      "text": "@AdamHoltererer At least we break things less",
+      "url": "https://x.com/thsottiaux/status/2128238343527989714",
+      "at": "2026-12-02T21:22:16.000Z",
+      "parentId": "2128228334517514488",
+      "parent": {
+        "author": "AdamHoltererer",
+        "text": "Why OpenAI resets your limits",
+        "url": "https://x.com/AdamHoltererer/status/2128228334517514488"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "At least we break things less",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2128186557094097294",
+      "author": "thsottiaux",
+      "text": "@rezoundous 👀",
+      "url": "https://x.com/thsottiaux/status/2128186557094097294",
+      "at": "2026-12-02T17:56:29.000Z",
+      "parentId": "2128168566075662751",
+      "parent": {
+        "author": "rezoundous",
+        "text": "hold on. just noticed Codex getting 2 resets back to back wtf is happening",
+        "url": "https://x.com/rezoundous/status/2128168566075662751"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "👀",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2127987172976529572",
       "author": "thsottiaux",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
@@ -4439,14 +4488,23 @@
         "2115330127886463244"
       ],
       "basis": "announcement"
+    },
+    {
+      "id": "2128395632465576043",
+      "date": "2026-12-03",
+      "type": "regular",
+      "postIds": [
+        "2128395632465576043"
+      ],
+      "basis": "confirmation"
     }
   ],
-  "checkedAt": "2026-12-02T08:53:40.872Z",
-  "lastAttemptAt": "2026-12-03T10:51:46.228Z",
-  "historyCheckedAt": "2026-12-02T08:50:00.604Z",
+  "checkedAt": "2026-12-04T07:17:22.786Z",
+  "lastAttemptAt": "2026-12-04T07:17:22.786Z",
+  "historyCheckedAt": "2026-12-04T07:15:44.355Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": "Error: Source returned 404",
+  "error": null,
   "pendingCursor": null,
   "catchupBoundary": null,
   "historyError": null
