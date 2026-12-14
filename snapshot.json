@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "id": "2132177882277662828",
+      "author": "thsottiaux",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "at": "2026-12-13T18:16:35.000Z",
+      "parentId": "2132121329201782910",
+      "parent": {
+        "author": "StefanoGPT",
+        "text": "Hey @thsottiaux if the 3X is permanent, why are Plus users still hitting the limit after a few prompts on Medium?",
+        "url": "https://x.com/StefanoGPT/status/2132121329201782910"
+      },
+      "parentMissing": false,
+      "category": "clarification",
+      "summary": "Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2131850404975788448",
+      "author": "thsottiaux",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448",
+      "at": "2026-12-12T20:35:19.000Z",
+      "parentId": "2131720184809562492",
+      "parent": {
+        "author": "zoedotai",
+        "text": "6.3 astra is amazing for design, 3D work and game dev\n\nnot a daily driver tho, it gobbles usage faster than fable 5.2\n\nopenai needs to drop 6.3 sol, \"almost as good as astra, at 1/5th price\"\n\nonly then will they have a true neon/opus competitor\n\n6.3 astra is a fable competitor",
+        "url": "https://x.com/zoedotai/status/2131720184809562492"
+      },
+      "parentMissing": false,
+      "category": "clarification",
+      "summary": "Talking about 5h limit on Plus 20 plan?",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2131631435949961222",
       "author": "thsottiaux",
       "text": "@alexmichael What's XQC",
@@ -4574,13 +4610,13 @@
       "basis": "confirmation"
     }
   ],
-  "checkedAt": "2026-12-12T08:11:39.465Z",
-  "lastAttemptAt": "2026-12-13T13:16:13.553Z",
-  "historyCheckedAt": "2026-12-12T08:11:40.712Z",
+  "checkedAt": "2026-12-14T04:26:57.229Z",
+  "lastAttemptAt": "2026-12-14T04:26:57.229Z",
+  "historyCheckedAt": "2026-12-14T04:26:43.192Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": "Error: Source returned 404",
-  "pendingCursor": null,
-  "catchupBoundary": null,
+  "error": "Reply catch-up in progress",
+  "pendingCursor": "DAAHCgABHZeQMEp__8kLAAIAAAATMjEzMTQ3NjgxMjgxOTgzNzMwMggAAwAAAAIAAA",
+  "catchupBoundary": "2026-12-12T08:11:39.465Z",
   "historyError": null
 }
