@@ -3901,5 +3901,16 @@
     "newPosts": 0,
     "error": null,
     "historyError": null
+  },
+  {
+    "startedAt": "2026-12-15T15:33:16.153Z",
+    "finishedAt": "2026-12-15T15:33:16.934Z",
+    "status": "failed",
+    "checkedAt": "2026-12-14T21:24:27.774Z",
+    "posts": 258,
+    "events": 63,
+    "newPosts": 0,
+    "error": "Error: Source returned 500",
+    "historyError": null
   }
 ]
