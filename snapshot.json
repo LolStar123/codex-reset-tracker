@@ -4610,12 +4610,12 @@
       "basis": "confirmation"
     }
   ],
-  "checkedAt": "2026-12-16T18:13:07.229Z",
-  "lastAttemptAt": "2026-12-17T00:06:57.605Z",
-  "historyCheckedAt": "2026-12-16T18:08:33.847Z",
+  "checkedAt": "2026-12-17T05:42:46.013Z",
+  "lastAttemptAt": "2026-12-17T05:42:46.013Z",
+  "historyCheckedAt": "2026-12-17T05:42:46.942Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": "Error: Source returned 404",
+  "error": null,
   "pendingCursor": null,
   "catchupBoundary": null,
   "historyError": null
