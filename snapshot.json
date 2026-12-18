@@ -4611,11 +4611,11 @@
     }
   ],
   "checkedAt": "2026-12-18T06:14:52.410Z",
-  "lastAttemptAt": "2026-12-18T06:14:52.410Z",
+  "lastAttemptAt": "2026-12-18T12:53:51.690Z",
   "historyCheckedAt": "2026-12-18T06:10:21.211Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": null,
+  "error": "Error: Source returned 404",
   "pendingCursor": null,
   "catchupBoundary": null,
   "historyError": null
