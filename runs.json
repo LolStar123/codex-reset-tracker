@@ -4121,5 +4121,16 @@
     "newPosts": 0,
     "error": "Error: Source returned 404",
     "historyError": null
+  },
+  {
+    "startedAt": "2026-12-20T06:22:55.816Z",
+    "finishedAt": "2026-12-20T06:22:57.462Z",
+    "status": "failed",
+    "checkedAt": "2026-12-19T22:23:02.877Z",
+    "posts": 260,
+    "events": 63,
+    "newPosts": 0,
+    "error": "Error: Source returned 404",
+    "historyError": null
   }
 ]
