@@ -4663,9 +4663,9 @@
       "basis": "confirmation"
     }
   ],
-  "checkedAt": "2026-12-22T08:00:51.609Z",
-  "lastAttemptAt": "2026-12-22T08:00:51.609Z",
-  "historyCheckedAt": "2026-12-22T08:00:27.108Z",
+  "checkedAt": "2026-12-22T15:45:28.161Z",
+  "lastAttemptAt": "2026-12-22T15:45:28.161Z",
+  "historyCheckedAt": "2026-12-22T15:41:17.712Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
   "error": null,
