@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": "2135894450614550969",
+      "author": "thsottiaux",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "at": "2026-12-24T00:24:54.000Z",
+      "parent": {
+        "author": "OpenAIDevs",
+        "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+        "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2134450744753549321",
       "author": "thsottiaux",
       "text": "@The_Alex Alex, we have other users",
@@ -4663,9 +4680,9 @@
       "basis": "confirmation"
     }
   ],
-  "checkedAt": "2026-12-23T20:30:27.971Z",
-  "lastAttemptAt": "2026-12-23T20:30:27.971Z",
-  "historyCheckedAt": "2026-12-23T20:29:50.653Z",
+  "checkedAt": "2026-12-24T00:42:10.625Z",
+  "lastAttemptAt": "2026-12-24T00:42:10.625Z",
+  "historyCheckedAt": "2026-12-24T00:40:11.017Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
   "error": null,
