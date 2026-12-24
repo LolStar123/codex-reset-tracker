@@ -141728,26 +141728,16 @@
       "screen_name": "niodev_",
       "url": "https://x.com/niodev_",
       "id": "1739442265351766016",
-      "followers": 61,
+      "followers": 63,
       "following": 26,
-      "likes": 181,
+      "likes": 182,
       "media_count": 12,
-      "statuses": 79,
+      "statuses": 80,
       "name": "Matheus Rodrigues",
       "description": "Founder & Lead Researcher at @MeridianPapers \nInvestigating how AI works, where it fails, and what it costs.",
       "raw_description": {
         "text": "Founder & Lead Researcher at @MeridianPapers \nInvestigating how AI works, where it fails, and what it costs.",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              29,
-              44
-            ],
-            "original": "MeridianPapers",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "https://pbs.twimg.com/profile_banners/1739442265351766016/1798003730",
@@ -141767,13 +141757,13 @@
     },
     "replies": 75,
     "reposts": 20,
-    "likes": 1520,
-    "bookmarks": 37,
+    "likes": 1536,
+    "bookmarks": 38,
     "quotes": 4,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 04:11:42 +0000 2026",
     "created_timestamp": 1797912702,
-    "views": 238584,
+    "views": 245068,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -141885,7 +141875,7 @@
       "url": "https://x.com/onuro",
       "id": "13106662",
       "followers": 3985,
-      "following": 1193,
+      "following": 1194,
       "likes": 5386,
       "media_count": 1613,
       "statuses": 8638,
@@ -141894,33 +141884,6 @@
       "raw_description": {
         "text": "Design since 2002. \n\nPast: Founding Designer @Udemy(2011)  @get_writer(2017). Design @Automattic. Co-founder of https://t.co/EOqpIp9EJ9. Maker at https://t.co/W3GFfqaIb2",
         "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              45,
-              51
-            ],
-            "original": "Udemy",
-            "id": ""
-          },
-          {
-            "type": "mention",
-            "indices": [
-              59,
-              70
-            ],
-            "original": "get_writer",
-            "id": ""
-          },
-          {
-            "type": "mention",
-            "indices": [
-              85,
-              96
-            ],
-            "original": "Automattic",
-            "id": ""
-          },
           {
             "type": "url",
             "indices": [
@@ -141959,16 +141922,16 @@
       },
       "type": "profile"
     },
-    "replies": 37,
+    "replies": 36,
     "reposts": 10,
-    "likes": 626,
+    "likes": 627,
     "bookmarks": 69,
     "quotes": 3,
     "embed_card": "summary_large_image",
     "created_at": "Mon Dec 21 21:57:01 +0000 2026",
     "created_timestamp": 1797890221,
     "possibly_sensitive": false,
-    "views": 258944,
+    "views": 261760,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
@@ -142023,7 +141986,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142032,17 +141995,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -142059,13 +142012,13 @@
     },
     "replies": 402,
     "reposts": 14,
-    "likes": 1975,
-    "bookmarks": 20,
+    "likes": 1983,
+    "bookmarks": 21,
     "quotes": 20,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 06:52:24 +0000 2026",
     "created_timestamp": 1797922344,
-    "views": 224776,
+    "views": 227004,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142110,9 +142063,9 @@
       "id": "1375680193164058625",
       "followers": 62,
       "following": 84,
-      "likes": 140,
-      "media_count": 42,
-      "statuses": 150,
+      "likes": 145,
+      "media_count": 43,
+      "statuses": 154,
       "name": "PENGYWAN",
       "description": "I make AI build cool stuff. Cinematic 3D clips and playable mini games.",
       "raw_description": {
@@ -142134,14 +142087,14 @@
     },
     "replies": 23,
     "reposts": 18,
-    "likes": 394,
-    "bookmarks": 76,
+    "likes": 396,
+    "bookmarks": 77,
     "quotes": 3,
     "embed_card": "player",
     "created_at": "Mon Dec 21 19:50:21 +0000 2026",
     "created_timestamp": 1797882621,
     "possibly_sensitive": false,
-    "views": 57206,
+    "views": 58558,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142264,7 +142217,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142273,17 +142226,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -142300,13 +142243,13 @@
     },
     "replies": 32,
     "reposts": 3,
-    "likes": 379,
+    "likes": 380,
     "bookmarks": 4,
     "quotes": 0,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 06:49:51 +0000 2026",
     "created_timestamp": 1797922191,
-    "views": 45778,
+    "views": 47045,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142349,11 +142292,11 @@
       "screen_name": "UniverseIce",
       "url": "https://x.com/UniverseIce",
       "id": "830695053118943232",
-      "followers": 603930,
+      "followers": 603962,
       "following": 562,
-      "likes": 1397,
-      "media_count": 7116,
-      "statuses": 15990,
+      "likes": 1400,
+      "media_count": 7119,
+      "statuses": 15994,
       "name": "Ice Universe",
       "description": "600K followers on X\nGlobal Tech Analyst\nAI • Mobile • Chips • Robotics\nExclusive Leaks & Industry Insights\nDM for business inquiries",
       "raw_description": {
@@ -142375,14 +142318,14 @@
     },
     "replies": 57,
     "reposts": 32,
-    "likes": 1163,
-    "bookmarks": 227,
+    "likes": 1164,
+    "bookmarks": 228,
     "quotes": 9,
     "embed_card": "player",
     "created_at": "Tue Dec 22 02:36:30 +0000 2026",
     "created_timestamp": 1797906990,
     "possibly_sensitive": false,
-    "views": 249903,
+    "views": 253976,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
@@ -142495,7 +142438,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142504,17 +142447,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -142529,15 +142462,15 @@
       },
       "type": "profile"
     },
-    "replies": 193,
+    "replies": 195,
     "reposts": 46,
-    "likes": 3220,
+    "likes": 3235,
     "bookmarks": 149,
     "quotes": 9,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 06:47:12 +0000 2026",
     "created_timestamp": 1797922032,
-    "views": 164276,
+    "views": 167510,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
@@ -142596,14 +142529,14 @@
       "type": "profile"
     },
     "replies": 142,
-    "reposts": 1019,
-    "likes": 48714,
-    "bookmarks": 539,
+    "reposts": 1018,
+    "likes": 48717,
+    "bookmarks": 538,
     "quotes": 17,
     "embed_card": "summary_large_image",
     "created_at": "Mon Dec 21 19:39:55 +0000 2026",
     "created_timestamp": 1797881995,
-    "views": 657774,
+    "views": 659205,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142638,7 +142571,7 @@
         "screen_name": "thsottiaux",
         "url": "https://x.com/thsottiaux",
         "id": "1953337039510003712",
-        "followers": 1232519,
+        "followers": 1235891,
         "following": 80,
         "likes": 11262,
         "media_count": 182,
@@ -142647,17 +142580,7 @@
         "description": "Codex & ChatGPT @OpenAI",
         "raw_description": {
           "text": "Codex & ChatGPT @OpenAI",
-          "facets": [
-            {
-              "type": "mention",
-              "indices": [
-                16,
-                23
-              ],
-              "original": "OpenAI",
-              "id": ""
-            }
-          ]
+          "facets": []
         },
         "location": "",
         "banner_url": "",
@@ -142672,16 +142595,16 @@
         },
         "type": "profile"
       },
-      "replies": 1702,
-      "reposts": 585,
-      "likes": 14874,
-      "bookmarks": 1252,
-      "quotes": 295,
+      "replies": 1707,
+      "reposts": 586,
+      "likes": 14892,
+      "bookmarks": 1255,
+      "quotes": 296,
       "embed_card": "summary_large_image",
       "created_at": "Mon Dec 21 19:04:27 +0000 2026",
       "created_timestamp": 1797879867,
       "possibly_sensitive": false,
-      "views": 2257534,
+      "views": 2282442,
       "is_note_tweet": false,
       "community_note": null,
       "lang": null,
@@ -142705,14 +142628,6 @@
             "height": 2400
           }
         ]
-      },
-      "quote": {
-        "type": "tombstone",
-        "provider": "twitter",
-        "reason": "unavailable",
-        "message": "This post is unavailable",
-        "id": "2134916389551132815",
-        "url": "https://x.com/i/status/2134916389551132815"
       },
       "provider": "twitter",
       "reposted_by": null
@@ -142747,7 +142662,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142756,17 +142671,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -142782,14 +142687,14 @@
       "type": "profile"
     },
     "replies": 52,
-    "reposts": 6,
-    "likes": 940,
+    "reposts": 7,
+    "likes": 941,
     "bookmarks": 8,
     "quotes": 2,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 06:40:32 +0000 2026",
     "created_timestamp": 1797921632,
-    "views": 84790,
+    "views": 85754,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142820,26 +142725,16 @@
       "screen_name": "snowmaker",
       "url": "https://x.com/snowmaker",
       "id": "3587741",
-      "followers": 66173,
+      "followers": 66186,
       "following": 877,
-      "likes": 25131,
+      "likes": 25148,
       "media_count": 185,
-      "statuses": 2240,
+      "statuses": 2243,
       "name": "Jared Friedman",
       "description": "founder, techno-optimist, college dropout, partner at @ycombinator.",
       "raw_description": {
         "text": "founder, techno-optimist, college dropout, partner at @ycombinator.",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              54,
-              66
-            ],
-            "original": "ycombinator",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "San Francisco",
       "banner_url": "https://pbs.twimg.com/profile_banners/3587741/1584250182",
@@ -142859,13 +142754,13 @@
     },
     "replies": 130,
     "reposts": 16,
-    "likes": 947,
+    "likes": 957,
     "bookmarks": 157,
     "quotes": 12,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 05:57:10 +0000 2026",
     "created_timestamp": 1797919030,
-    "views": 149837,
+    "views": 154470,
     "is_note_tweet": true,
     "community_note": null,
     "lang": "en",
@@ -142901,7 +142796,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142910,17 +142805,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -142937,13 +142822,13 @@
     },
     "replies": 77,
     "reposts": 5,
-    "likes": 660,
+    "likes": 671,
     "bookmarks": 13,
     "quotes": 1,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 06:31:53 +0000 2026",
     "created_timestamp": 1797921113,
-    "views": 82946,
+    "views": 86906,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -142974,7 +142859,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -142983,17 +142868,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -143008,15 +142883,15 @@
       },
       "type": "profile"
     },
-    "replies": 3980,
+    "replies": 3999,
     "reposts": 97,
-    "likes": 4888,
-    "bookmarks": 206,
+    "likes": 4913,
+    "bookmarks": 207,
     "quotes": 81,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 05:19:16 +0000 2026",
     "created_timestamp": 1797916756,
-    "views": 1422411,
+    "views": 1480112,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -143053,7 +142928,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -143062,17 +142937,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -143089,14 +142954,14 @@
     },
     "replies": 179,
     "reposts": 27,
-    "likes": 926,
+    "likes": 944,
     "bookmarks": 107,
     "quotes": 10,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 05:22:23 +0000 2026",
     "created_timestamp": 1797916943,
     "possibly_sensitive": false,
-    "views": 670997,
+    "views": 716077,
     "is_note_tweet": false,
     "community_note": null,
     "lang": null,
@@ -143139,11 +143004,11 @@
       "screen_name": "_jayyy18_13k",
       "url": "https://x.com/_jayyy18_13k",
       "id": "2042826624488349696",
-      "followers": 1414,
-      "following": 639,
-      "likes": 9234,
-      "media_count": 723,
-      "statuses": 4900,
+      "followers": 1415,
+      "following": 640,
+      "likes": 9242,
+      "media_count": 726,
+      "statuses": 4907,
       "name": "Jaysen♨️",
       "description": "18 | SI (AI) enthusiast",
       "raw_description": {
@@ -143168,13 +143033,13 @@
     },
     "replies": 120,
     "reposts": 43,
-    "likes": 3855,
+    "likes": 3859,
     "bookmarks": 67,
     "quotes": 10,
     "embed_card": "tweet",
     "created_at": "Mon Dec 21 23:17:49 +0000 2026",
     "created_timestamp": 1797895069,
-    "views": 461837,
+    "views": 463779,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "pt",
@@ -143210,7 +143075,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -143219,17 +143084,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -143244,15 +143099,15 @@
       },
       "type": "profile"
     },
-    "replies": 489,
-    "reposts": 108,
-    "likes": 11617,
+    "replies": 490,
+    "reposts": 109,
+    "likes": 11624,
     "bookmarks": 130,
     "quotes": 50,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 05:20:44 +0000 2026",
     "created_timestamp": 1797916844,
-    "views": 422854,
+    "views": 424779,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -143682,11 +143537,11 @@
       "screen_name": "TimJayas",
       "url": "https://x.com/TimJayas",
       "id": "1956954573614313472",
-      "followers": 6693,
+      "followers": 6692,
       "following": 630,
-      "likes": 23880,
-      "media_count": 1885,
-      "statuses": 22782,
+      "likes": 23890,
+      "media_count": 1886,
+      "statuses": 22799,
       "name": "Tim Jayas",
       "description": "building stuff with AI\nfollow and i’ll keep you posted 🏎️💨",
       "raw_description": {
@@ -143708,14 +143563,14 @@
     },
     "replies": 30,
     "reposts": 9,
-    "likes": 1772,
+    "likes": 1796,
     "bookmarks": 110,
-    "quotes": 5,
+    "quotes": 6,
     "embed_card": "summary_large_image",
     "created_at": "Tue Dec 22 07:05:21 +0000 2026",
     "created_timestamp": 1797923121,
     "possibly_sensitive": false,
-    "views": 273456,
+    "views": 283439,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -143767,7 +143622,7 @@
         "screen_name": "thsottiaux",
         "url": "https://x.com/thsottiaux",
         "id": "1953337039510003712",
-        "followers": 1232519,
+        "followers": 1235891,
         "following": 80,
         "likes": 11262,
         "media_count": 182,
@@ -143776,17 +143631,7 @@
         "description": "Codex & ChatGPT @OpenAI",
         "raw_description": {
           "text": "Codex & ChatGPT @OpenAI",
-          "facets": [
-            {
-              "type": "mention",
-              "indices": [
-                16,
-                23
-              ],
-              "original": "OpenAI",
-              "id": ""
-            }
-          ]
+          "facets": []
         },
         "location": "",
         "banner_url": "",
@@ -143803,17 +143648,22 @@
       },
       "replies": 171,
       "reposts": 24,
-      "likes": 3502,
-      "bookmarks": 50,
+      "likes": 3532,
+      "bookmarks": 51,
       "quotes": 13,
       "embed_card": "tweet",
       "created_at": "Tue Dec 22 07:01:48 +0000 2026",
       "created_timestamp": 1797922908,
-      "views": 466127,
+      "views": 481697,
       "is_note_tweet": false,
       "community_note": null,
       "lang": "en",
-      "replying_to": null,
+      "replying_to": {
+        "screen_name": "niodev_",
+        "status": "2135226752117223819",
+        "url": "https://x.com/niodev_/status/2135226752117223819",
+        "profile_url": "https://x.com/niodev_"
+      },
       "media": {},
       "provider": "twitter",
       "reposted_by": null
@@ -143848,7 +143698,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -143857,17 +143707,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -143882,15 +143722,15 @@
       },
       "type": "profile"
     },
-    "replies": 153,
-    "reposts": 10,
-    "likes": 2997,
+    "replies": 157,
+    "reposts": 11,
+    "likes": 3097,
     "bookmarks": 19,
-    "quotes": 10,
+    "quotes": 11,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 19:37:12 +0000 2026",
     "created_timestamp": 1797968232,
-    "views": 122983,
+    "views": 131767,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -143921,11 +143761,11 @@
       "screen_name": "lucas_builds",
       "url": "https://x.com/lucas_builds",
       "id": "2054496501670277120",
-      "followers": 4124,
-      "following": 2535,
-      "likes": 18218,
+      "followers": 4130,
+      "following": 2537,
+      "likes": 18224,
       "media_count": 137,
-      "statuses": 10082,
+      "statuses": 10087,
       "name": "Lucas",
       "description": "Claude Code addict from Germany 🇩🇪\nMostly here to ask how the fuck AI moves this fast 😂",
       "raw_description": {
@@ -143945,15 +143785,15 @@
       },
       "type": "profile"
     },
-    "replies": 182,
+    "replies": 184,
     "reposts": 5,
-    "likes": 227,
+    "likes": 239,
     "bookmarks": 10,
     "quotes": 5,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 11:30:00 +0000 2026",
     "created_timestamp": 1797939000,
-    "views": 96201,
+    "views": 105758,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144000,7 +143840,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144009,17 +143849,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144036,14 +143866,14 @@
     },
     "replies": 97,
     "reposts": 12,
-    "likes": 1107,
-    "bookmarks": 20,
+    "likes": 1181,
+    "bookmarks": 21,
     "quotes": 3,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 05:54:43 +0000 2026",
     "created_timestamp": 1798005283,
     "possibly_sensitive": false,
-    "views": 86926,
+    "views": 96745,
     "is_note_tweet": false,
     "community_note": null,
     "lang": null,
@@ -144116,11 +143946,11 @@
       "screen_name": "mylesBaiM",
       "url": "https://x.com/mylesBaiM",
       "id": "2101544198839394304",
-      "followers": 7980,
-      "following": 5009,
-      "likes": 31421,
-      "media_count": 619,
-      "statuses": 39635,
+      "followers": 8043,
+      "following": 5011,
+      "likes": 31540,
+      "media_count": 621,
+      "statuses": 39797,
       "name": "myles bsi",
       "description": "ChatGPT Loyalist | AI & Vibe Coding 🤖\n\nCodex 20x User | Full-Stack Dev\n\nExploring AI tools, sharing coding\n\nexperiences & exposing the truth 🚀",
       "raw_description": {
@@ -144143,16 +143973,16 @@
       },
       "type": "profile"
     },
-    "replies": 153,
-    "reposts": 15,
-    "likes": 2455,
-    "bookmarks": 133,
+    "replies": 170,
+    "reposts": 17,
+    "likes": 2677,
+    "bookmarks": 142,
     "quotes": 6,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 02:11:47 +0000 2026",
     "created_timestamp": 1797991907,
     "possibly_sensitive": false,
-    "views": 498340,
+    "views": 565707,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "zh",
@@ -144228,7 +144058,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144237,17 +144067,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144262,15 +144082,15 @@
       },
       "type": "profile"
     },
-    "replies": 332,
-    "reposts": 46,
-    "likes": 6441,
-    "bookmarks": 69,
-    "quotes": 26,
+    "replies": 354,
+    "reposts": 48,
+    "likes": 6925,
+    "bookmarks": 73,
+    "quotes": 27,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 05:48:58 +0000 2026",
     "created_timestamp": 1798004938,
-    "views": 421426,
+    "views": 482461,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144311,26 +144131,16 @@
       "screen_name": "niodev_",
       "url": "https://x.com/niodev_",
       "id": "1739442265351766016",
-      "followers": 61,
+      "followers": 63,
       "following": 26,
-      "likes": 181,
+      "likes": 182,
       "media_count": 12,
-      "statuses": 79,
+      "statuses": 80,
       "name": "Matheus Rodrigues",
       "description": "Founder & Lead Researcher at @MeridianPapers \nInvestigating how AI works, where it fails, and what it costs.",
       "raw_description": {
         "text": "Founder & Lead Researcher at @MeridianPapers \nInvestigating how AI works, where it fails, and what it costs.",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              29,
-              44
-            ],
-            "original": "MeridianPapers",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "https://pbs.twimg.com/profile_banners/1739442265351766016/1798003730",
@@ -144350,13 +144160,13 @@
     },
     "replies": 3,
     "reposts": 1,
-    "likes": 294,
+    "likes": 297,
     "bookmarks": 2,
     "quotes": 0,
     "embed_card": "tweet",
     "created_at": "Tue Dec 22 07:04:33 +0000 2026",
     "created_timestamp": 1797923073,
-    "views": 62451,
+    "views": 66575,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144397,7 +144207,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144406,17 +144216,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144433,13 +144233,13 @@
     },
     "replies": 15,
     "reposts": 1,
-    "likes": 93,
+    "likes": 96,
     "bookmarks": 0,
     "quotes": 2,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 04:46:08 +0000 2026",
     "created_timestamp": 1798001168,
-    "views": 27193,
+    "views": 30942,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144470,7 +144270,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144479,17 +144279,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144504,15 +144294,15 @@
       },
       "type": "profile"
     },
-    "replies": 5561,
-    "reposts": 277,
-    "likes": 11536,
-    "bookmarks": 287,
-    "quotes": 378,
+    "replies": 5686,
+    "reposts": 287,
+    "likes": 12036,
+    "bookmarks": 295,
+    "quotes": 387,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 04:45:47 +0000 2026",
     "created_timestamp": 1798001147,
-    "views": 1564437,
+    "views": 1731451,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144550,11 +144340,11 @@
       "screen_name": "AdamHoltererer",
       "url": "https://x.com/AdamHoltererer",
       "id": "1664269804558229509",
-      "followers": 34297,
+      "followers": 34327,
       "following": 699,
-      "likes": 91167,
-      "media_count": 5813,
-      "statuses": 19511,
+      "likes": 91196,
+      "media_count": 5822,
+      "statuses": 19523,
       "name": "Adam Holter",
       "description": "taking dominion of AI",
       "raw_description": {
@@ -144577,16 +144367,16 @@
       },
       "type": "profile"
     },
-    "replies": 212,
-    "reposts": 128,
-    "likes": 4331,
-    "bookmarks": 445,
-    "quotes": 42,
+    "replies": 235,
+    "reposts": 153,
+    "likes": 4849,
+    "bookmarks": 516,
+    "quotes": 49,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 13:10:00 +0000 2026",
     "created_timestamp": 1798031400,
     "possibly_sensitive": false,
-    "views": 222422,
+    "views": 311024,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144652,7 +144442,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144661,17 +144451,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144686,16 +144466,16 @@
       },
       "type": "profile"
     },
-    "replies": 86,
-    "reposts": 7,
-    "likes": 713,
-    "bookmarks": 9,
+    "replies": 96,
+    "reposts": 11,
+    "likes": 991,
+    "bookmarks": 15,
     "quotes": 4,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 20:12:03 +0000 2026",
     "created_timestamp": 1798056723,
     "possibly_sensitive": false,
-    "views": 31231,
+    "views": 49182,
     "is_note_tweet": false,
     "community_note": null,
     "lang": null,
@@ -144745,7 +144525,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -144754,17 +144534,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -144779,15 +144549,15 @@
       },
       "type": "profile"
     },
-    "replies": 397,
-    "reposts": 78,
-    "likes": 1575,
-    "bookmarks": 296,
-    "quotes": 70,
+    "replies": 1663,
+    "reposts": 447,
+    "likes": 9290,
+    "bookmarks": 2247,
+    "quotes": 325,
     "embed_card": "player",
     "created_at": "Thu Dec 24 00:24:54 +0000 2026",
     "created_timestamp": 1798071894,
-    "views": 71443,
+    "views": 969017,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -144822,11 +144592,11 @@
         "screen_name": "OpenAIDevs",
         "url": "https://x.com/OpenAIDevs",
         "id": "1633874951508721686",
-        "followers": 510497,
+        "followers": 512824,
         "following": 1,
-        "likes": 5982,
+        "likes": 5998,
         "media_count": 724,
-        "statuses": 3647,
+        "statuses": 3655,
         "name": "OpenAI Developers",
         "description": "Official updates for developers building with Codex & the OpenAI Platform • Service status: https://status.openai.com",
         "raw_description": {
@@ -144860,16 +144630,16 @@
         },
         "type": "profile"
       },
-      "replies": 100,
-      "reposts": 112,
-      "likes": 1071,
-      "bookmarks": 325,
-      "quotes": 106,
+      "replies": 496,
+      "reposts": 909,
+      "likes": 10943,
+      "bookmarks": 4359,
+      "quotes": 863,
       "embed_card": "player",
       "created_at": "Thu Dec 24 00:21:15 +0000 2026",
       "created_timestamp": 1798071675,
       "possibly_sensitive": false,
-      "views": 76874,
+      "views": 1571225,
       "is_note_tweet": false,
       "community_note": null,
       "lang": "en",
@@ -144879,10 +144649,10 @@
           {
             "id": "2135893366357602304",
             "url": "https://video.twimg.com/amplify_video/2135893366357602304/vid/avc1/1440x720/YCKMNszh63A4EjoO.mp4?tag=16",
-            "thumbnail_url": "https://pbs.twimg.com/media/HaQ4KiOXIAAfUtv.jpg",
+            "thumbnail_url": "https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg",
             "duration": 67.25,
             "width": 1920,
-            "height": 1080,
+            "height": 960,
             "format": "video/mp4",
             "type": "video",
             "formats": [
@@ -144916,10 +144686,10 @@
           {
             "id": "2135893366357602304",
             "url": "https://video.twimg.com/amplify_video/2135893366357602304/vid/avc1/1440x720/YCKMNszh63A4EjoO.mp4?tag=16",
-            "thumbnail_url": "https://pbs.twimg.com/media/HaQ4KiOXIAAfUtv.jpg",
+            "thumbnail_url": "https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg",
             "duration": 67.25,
             "width": 1920,
-            "height": 1080,
+            "height": 960,
             "format": "video/mp4",
             "type": "video",
             "formats": [
@@ -144973,11 +144743,11 @@
       "screen_name": "adonis_singh",
       "url": "https://x.com/adonis_singh",
       "id": "1591379820658696192",
-      "followers": 17529,
-      "following": 652,
-      "likes": 95148,
-      "media_count": 2675,
-      "statuses": 13115,
+      "followers": 17540,
+      "following": 653,
+      "likes": 95206,
+      "media_count": 2678,
+      "statuses": 13124,
       "name": "adi",
       "description": "18 • probing LLMs",
       "raw_description": {
@@ -145000,15 +144770,15 @@
       },
       "type": "profile"
     },
-    "replies": 6,
-    "reposts": 0,
-    "likes": 78,
-    "bookmarks": 0,
-    "quotes": 0,
+    "replies": 12,
+    "reposts": 1,
+    "likes": 171,
+    "bookmarks": 1,
+    "quotes": 2,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 22:44:59 +0000 2026",
     "created_timestamp": 1798065899,
-    "views": 17977,
+    "views": 72759,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -145044,7 +144814,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -145053,17 +144823,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -145078,15 +144838,15 @@
       },
       "type": "profile"
     },
-    "replies": 46,
-    "reposts": 5,
-    "likes": 332,
-    "bookmarks": 2,
-    "quotes": 0,
+    "replies": 74,
+    "reposts": 8,
+    "likes": 686,
+    "bookmarks": 7,
+    "quotes": 3,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 23:50:23 +0000 2026",
     "created_timestamp": 1798069823,
-    "views": 17726,
+    "views": 70616,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -145129,7 +144889,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -145138,17 +144898,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -145163,16 +144913,16 @@
       },
       "type": "profile"
     },
-    "replies": 292,
-    "reposts": 21,
-    "likes": 915,
-    "bookmarks": 32,
-    "quotes": 12,
+    "replies": 366,
+    "reposts": 33,
+    "likes": 1541,
+    "bookmarks": 48,
+    "quotes": 14,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 23:02:01 +0000 2026",
     "created_timestamp": 1798066921,
     "possibly_sensitive": false,
-    "views": 110773,
+    "views": 290004,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -145227,7 +144977,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -145236,17 +144986,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -145261,15 +145001,15 @@
       },
       "type": "profile"
     },
-    "replies": 143,
-    "reposts": 46,
-    "likes": 2475,
-    "bookmarks": 92,
-    "quotes": 26,
+    "replies": 182,
+    "reposts": 55,
+    "likes": 2962,
+    "bookmarks": 160,
+    "quotes": 42,
     "embed_card": "tweet",
     "created_at": "Wed Dec 23 22:49:01 +0000 2026",
     "created_timestamp": 1798066141,
-    "views": 98219,
+    "views": 416866,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -145280,6 +145020,7 @@
       "profile_url": "https://x.com/hydralabsai"
     },
     "media": {},
+    "source": "Twitter Web App",
     "provider": "twitter",
     "reposted_by": null
   },
@@ -145300,7 +145041,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -145309,17 +145050,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -145334,15 +145065,15 @@
       },
       "type": "profile"
     },
-    "replies": 552,
-    "reposts": 82,
-    "likes": 2501,
-    "bookmarks": 256,
-    "quotes": 23,
+    "replies": 607,
+    "reposts": 109,
+    "likes": 3283,
+    "bookmarks": 355,
+    "quotes": 29,
     "embed_card": "player",
     "created_at": "Wed Dec 23 20:37:16 +0000 2026",
     "created_timestamp": 1798058236,
-    "views": 215309,
+    "views": 369835,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
@@ -145387,7 +145118,7 @@
         "screen_name": "OpenAI",
         "url": "https://x.com/OpenAI",
         "id": "4398626122",
-        "followers": 5758618,
+        "followers": 5761061,
         "following": 4,
         "likes": 2744,
         "media_count": 844,
@@ -145425,16 +145156,16 @@
         },
         "type": "profile"
       },
-      "replies": 957,
-      "reposts": 866,
-      "likes": 11995,
-      "bookmarks": 2892,
-      "quotes": 667,
+      "replies": 1100,
+      "reposts": 1087,
+      "likes": 14376,
+      "bookmarks": 3552,
+      "quotes": 829,
       "embed_card": "player",
       "created_at": "Wed Dec 23 17:41:47 +0000 2026",
       "created_timestamp": 1798047707,
       "possibly_sensitive": false,
-      "views": 1322787,
+      "views": 1906093,
       "is_note_tweet": false,
       "community_note": null,
       "lang": "en",
@@ -145562,7 +145293,7 @@
       "screen_name": "thsottiaux",
       "url": "https://x.com/thsottiaux",
       "id": "1953337039510003712",
-      "followers": 1232519,
+      "followers": 1235891,
       "following": 80,
       "likes": 11262,
       "media_count": 182,
@@ -145571,17 +145302,7 @@
       "description": "Codex & ChatGPT @OpenAI",
       "raw_description": {
         "text": "Codex & ChatGPT @OpenAI",
-        "facets": [
-          {
-            "type": "mention",
-            "indices": [
-              16,
-              23
-            ],
-            "original": "OpenAI",
-            "id": ""
-          }
-        ]
+        "facets": []
       },
       "location": "",
       "banner_url": "",
@@ -145596,16 +145317,16 @@
       },
       "type": "profile"
     },
-    "replies": 335,
-    "reposts": 88,
-    "likes": 2703,
-    "bookmarks": 313,
-    "quotes": 47,
+    "replies": 410,
+    "reposts": 140,
+    "likes": 4027,
+    "bookmarks": 482,
+    "quotes": 61,
     "embed_card": "summary_large_image",
     "created_at": "Wed Dec 23 20:34:15 +0000 2026",
     "created_timestamp": 1798058055,
     "possibly_sensitive": false,
-    "views": 223919,
+    "views": 403474,
     "is_note_tweet": false,
     "community_note": null,
     "lang": "en",
