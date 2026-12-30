@@ -4605,5 +4605,16 @@
     "newPosts": 0,
     "error": null,
     "historyError": null
+  },
+  {
+    "startedAt": "2026-12-30T22:58:56.668Z",
+    "finishedAt": "2026-12-30T22:58:58.698Z",
+    "status": "ok",
+    "checkedAt": "2026-12-30T22:58:56.668Z",
+    "posts": 275,
+    "events": 65,
+    "newPosts": 2,
+    "error": null,
+    "historyError": null
   }
 ]

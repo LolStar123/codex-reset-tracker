@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "id": "2138400778054504849",
+      "author": "thsottiaux",
+      "text": "@buildwithrajath Thank you codex",
+      "url": "https://x.com/thsottiaux/status/2138400778054504849",
+      "at": "2026-12-30T22:24:09.000Z",
+      "parentId": "2138230279018045579",
+      "parent": {
+        "author": "buildwithrajath",
+        "text": "🚨 Morning, Tibo. I went through nearly 500 replies to see what ChatGPT and Codex users REALLY want OpenAI to fix in 2027.\n\nHere's what Codex users are asking for:\n\n1. 78 replies: Higher usage limits. Stop making users fight the 5-hour wall.\n2. 50 replies: Better models. Fix instruction following and stop shipping model regressions.\n3. 25 replies: More affordable subscription plans.\n4. 24 replies: Better memory and context retention.\n5. 13 replies: Separate ChatGPT and Codex usage limits.\n\nOther recurring requests include BANKED resets and TRANSPARENT usage tracking.\n\nTibo, here's the reality:Users don't need another flashy model announcement. They need OpenAI to fix the problems they're already paying for.\n\nListen to your users. Fix what they keep complaining about. Then build the next big thing.",
+        "url": "https://x.com/buildwithrajath/status/2138230279018045579"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Thank you codex",
+      "resetType": "banked",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138391202001297668",
+      "author": "thsottiaux",
+      "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+      "url": "https://x.com/thsottiaux/status/2138391202001297668",
+      "at": "2026-12-30T21:46:06.000Z",
+      "parentId": "2138268210810290681",
+      "parent": {
+        "author": "Economist9527",
+        "text": "I built an entire Space City with one prompt and my agent skill, realistic.\n\nThank you @thsottiaux for all the resets that made this possible!\n\n@ChatGPT @OpenAI @OpenAIDevs\n\nPlay: https://spacecity.world-execute.chatgpt.site/\nSkill: https://github.com/Haoming9527/realistic\nWatch original video: https://youtu.be/tmN8K03-OTw",
+        "url": "https://x.com/Economist9527/status/2138268210810290681"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Really stunning. Sad you can't ride the bikes.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2138086935554113935",
       "author": "thsottiaux",
       "at": "2026-12-30T01:37:03.000Z",
@@ -4876,9 +4912,9 @@
       "basis": "announcement"
     }
   ],
-  "checkedAt": "2026-12-30T17:45:44.424Z",
-  "lastAttemptAt": "2026-12-30T17:45:44.424Z",
-  "historyCheckedAt": "2026-12-30T17:42:44.807Z",
+  "checkedAt": "2026-12-30T22:58:56.668Z",
+  "lastAttemptAt": "2026-12-30T22:58:56.668Z",
+  "historyCheckedAt": "2026-12-30T22:58:58.420Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
   "error": null,
