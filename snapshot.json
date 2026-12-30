@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "2138086935554113935",
+      "author": "thsottiaux",
+      "at": "2026-12-30T01:37:03.000Z",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "summary": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "category": "confirmed",
+      "resetType": "regular",
+      "provenance": "history"
+    },
+    {
       "id": "2137714741552595054",
       "author": "thsottiaux",
       "text": "@mgeorgi We will reset again tomorrow",
@@ -4854,11 +4865,20 @@
         "2137338978378641753"
       ],
       "basis": "announcement"
+    },
+    {
+      "id": "2138086935554113935",
+      "date": "2026-12-30",
+      "type": "regular",
+      "postIds": [
+        "2138086935554113935"
+      ],
+      "basis": "announcement"
     }
   ],
-  "checkedAt": "2026-12-29T22:29:05.119Z",
-  "lastAttemptAt": "2026-12-29T22:29:05.119Z",
-  "historyCheckedAt": "2026-12-29T22:24:41.002Z",
+  "checkedAt": "2026-12-30T02:55:52.141Z",
+  "lastAttemptAt": "2026-12-30T02:55:52.141Z",
+  "historyCheckedAt": "2026-12-30T02:51:50.618Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
   "error": null,
