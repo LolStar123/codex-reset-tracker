@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "id": "2138427656140116438",
+      "author": "thsottiaux",
+      "text": "@TimJayas Not today, not today",
+      "url": "https://x.com/thsottiaux/status/2138427656140116438",
+      "at": "2026-12-31T00:10:57.000Z",
+      "parentId": "2138402112426164726",
+      "parent": {
+        "author": "TimJayas",
+        "text": "burn all your Codex usage, i have a feeling we may be getting another Tibo reset anytime now",
+        "url": "https://x.com/TimJayas/status/2138402112426164726"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Not today, not today",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138418160546218012",
+      "author": "thsottiaux",
+      "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+      "url": "https://x.com/thsottiaux/status/2138418160546218012",
+      "at": "2026-12-30T23:33:14.000Z",
+      "parentId": "2138403442729300359",
+      "parentMissing": true,
+      "category": "clarification",
+      "summary": "A couple things!",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2138400778054504849",
       "author": "thsottiaux",
       "text": "@buildwithrajath Thank you codex",
@@ -4912,9 +4943,9 @@
       "basis": "announcement"
     }
   ],
-  "checkedAt": "2026-12-30T22:58:56.668Z",
-  "lastAttemptAt": "2026-12-30T22:58:56.668Z",
-  "historyCheckedAt": "2026-12-30T22:58:58.420Z",
+  "checkedAt": "2026-12-31T03:30:47.607Z",
+  "lastAttemptAt": "2026-12-31T03:30:47.607Z",
+  "historyCheckedAt": "2026-12-31T03:26:06.757Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
   "error": null,
