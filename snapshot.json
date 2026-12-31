@@ -1,6 +1,55 @@
 {
   "posts": [
     {
+      "id": "2138509895813218755",
+      "author": "thsottiaux",
+      "text": "@Cowsep Also, used to love watching your stream. Thanks for all the great hours of fun.",
+      "url": "https://x.com/thsottiaux/status/2138509895813218755",
+      "at": "2026-12-31T05:37:45.000Z",
+      "parentId": "2138509638547222619",
+      "parent": {
+        "author": "thsottiaux",
+        "text": "@Cowsep Tomorrow = Reset",
+        "url": "https://x.com/thsottiaux/status/2138509638547222619"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138509638547222619",
+      "author": "thsottiaux",
+      "text": "@Cowsep Tomorrow = Reset",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "at": "2026-12-31T05:36:44.000Z",
+      "parentId": "2138489810193146206",
+      "parent": {
+        "author": "Cowsep",
+        "text": "@thsottiaux bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me",
+        "url": "https://x.com/Cowsep/status/2138489810193146206"
+      },
+      "parentMissing": false,
+      "category": "scheduled",
+      "summary": "Tomorrow = Reset",
+      "resetType": "regular",
+      "timing": "Reset expected tomorrow",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138488687654748540",
+      "author": "thsottiaux",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "at": "2026-12-31T04:13:28.000Z",
+      "parentMissing": false,
+      "category": "clarification",
+      "summary": "Humans here decide when to reset your rate limits.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2138427656140116438",
       "author": "thsottiaux",
       "text": "@TimJayas Not today, not today",
@@ -4943,12 +4992,12 @@
       "basis": "announcement"
     }
   ],
-  "checkedAt": "2026-12-31T03:30:47.607Z",
-  "lastAttemptAt": "2026-12-31T11:29:14.418Z",
-  "historyCheckedAt": "2026-12-31T03:26:06.757Z",
+  "checkedAt": "2026-12-31T18:56:41.973Z",
+  "lastAttemptAt": "2026-12-31T18:56:41.973Z",
+  "historyCheckedAt": "2026-12-31T18:52:04.762Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": "Error: Source returned 500",
+  "error": null,
   "pendingCursor": null,
   "catchupBoundary": null,
   "historyError": null
