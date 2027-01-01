@@ -4671,5 +4671,16 @@
     "newPosts": 0,
     "error": "Error: Source returned 404",
     "historyError": null
+  },
+  {
+    "startedAt": "2027-01-01T15:12:54.673Z",
+    "finishedAt": "2027-01-01T15:12:55.749Z",
+    "status": "failed",
+    "checkedAt": "2026-12-31T18:56:41.973Z",
+    "posts": 280,
+    "events": 65,
+    "newPosts": 0,
+    "error": "Error: Source returned 500",
+    "historyError": null
   }
 ]
