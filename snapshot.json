@@ -1,6 +1,59 @@
 {
   "posts": [
     {
+      "id": "2139094921131041121",
+      "author": "thsottiaux",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "at": "2027-01-01T20:22:26.000Z",
+      "parentId": "2139076969044332599",
+      "parent": {
+        "author": "trq212",
+        "text": "@Yuchenj_UW idk Rahul is CTO (he should have said that explicitly probably) for stuff like this, the buck stops with him\n\nit’s like how Tibo was the one who responded to about the codex app git diffs",
+        "url": "https://x.com/trq212/status/2139076969044332599"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Sir, I’m in charge of resets",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138859167104557308",
+      "author": "thsottiaux",
+      "text": "@lpolovets It’s been a pretty expensive but fun week",
+      "url": "https://x.com/thsottiaux/status/2138859167104557308",
+      "at": "2027-01-01T04:45:38.000Z",
+      "parentId": "2138752605933154658",
+      "parent": {
+        "author": "lpolovets",
+        "text": "Resets are great! But I don't get their economics.\n\nIf coding is $15B ARR for OpenAI, then a week of coding revenue is $300m. Maybe some resets don't get used, some users don't max out plans every week etc.. but still, is each reset announcement/tweet basically a $100m+ giveaway?",
+        "url": "https://x.com/lpolovets/status/2138752605933154658"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "It’s been a pretty expensive but fun week",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
+      "id": "2138805081932001443",
+      "author": "thsottiaux",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "at": "2027-01-01T01:10:43.000Z",
+      "parent": {
+        "author": "thsottiaux",
+        "text": "5pm PST",
+        "url": "https://x.com/thsottiaux/status/2138759663550452084"
+      },
+      "parentMissing": false,
+      "category": "hint",
+      "summary": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "resetType": "regular",
+      "provenance": "direct"
+    },
+    {
       "id": "2138509895813218755",
       "author": "thsottiaux",
       "text": "@Cowsep Also, used to love watching your stream. Thanks for all the great hours of fun.",
@@ -4992,12 +5045,12 @@
       "basis": "announcement"
     }
   ],
-  "checkedAt": "2026-12-31T18:56:41.973Z",
-  "lastAttemptAt": "2027-01-02T09:12:50.223Z",
-  "historyCheckedAt": "2026-12-31T18:52:04.762Z",
+  "checkedAt": "2027-01-02T16:17:13.387Z",
+  "lastAttemptAt": "2027-01-02T16:17:13.387Z",
+  "historyCheckedAt": "2027-01-02T16:12:36.032Z",
   "coverageStart": "2025-09-17T04:02:52.000Z",
   "replyCoverageStart": "2026-08-10T13:01:17.000Z",
-  "error": "Error: Source returned 500",
+  "error": null,
   "pendingCursor": null,
   "catchupBoundary": null,
   "historyError": null
